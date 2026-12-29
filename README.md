@@ -109,3 +109,7 @@ npx eas-cli build -p android --profile apk
 ## 🏛️ Institute Details
 **MET Institute of Technology**  
 *Bhujbal Knowledge City, Adgaon, Nashik, Maharashtra 422003*
+
+## Live Demo
+
+[Open the live application](https://met-inky.vercel.app)
